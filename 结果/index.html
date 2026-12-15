@@ -316,17 +316,28 @@
     padding: 10px 12px; margin-top: 8px;
   }
 
-  /* 会员升级 / AI 额度引导弹层 */
-  .modal .qr-box { text-align: center; }
+  /* 会员升级 / AI 额度引导弹层：左图右文 */
+  .modal.qr-wide { max-width: 660px; }
+  .modal .qr-box { display: flex; gap: 20px; align-items: flex-start; text-align: left; }
   .modal .qr-box img {
-    width: 232px; height: auto; display: block; margin: 4px auto 12px;
+    width: 210px; height: auto; flex: 0 0 210px; display: block; margin: 0;
     border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 6px;
   }
+  .modal .qr-box .qr-detail { flex: 1 1 auto; min-width: 0; }
   .modal .qr-box .qr-step { font-size: 14px; color: var(--ink-soft); line-height: 1.9; text-align: left; }
   .modal .qr-box .qr-step b { color: var(--seal); }
   .modal .qr-price {
-    display: inline-block; margin: 2px 0 10px; padding: 5px 14px; border-radius: 999px;
+    display: inline-block; margin: 2px 0 8px; padding: 5px 14px; border-radius: 999px;
     background: rgba(176, 58, 46, 0.08); color: var(--seal); font-size: 13px; letter-spacing: 1px;
+  }
+  .modal .qr-box .qr-note {
+    margin: 0 0 12px; font-size: 13.5px; color: var(--seal); font-weight: 600; letter-spacing: 0.5px;
+  }
+  @media (max-width: 560px) {
+    .modal .qr-box { flex-direction: column; align-items: center; text-align: center; }
+    .modal .qr-box img { flex: 0 0 auto; margin: 0 auto 12px; }
+    .modal .qr-box .qr-detail { width: 100%; }
+    .modal .qr-box .qr-step { text-align: left; }
   }
   /* ---------- 静态说明区（SEO 文案，可被搜索引擎抓取） ---------- */
   #seoIntro .seo-text p { font-size: 14.5px; color: var(--ink-soft); margin-bottom: 10px; }
@@ -501,17 +512,20 @@ var _hmt = _hmt || [];
   </div>
 
   <div class="modal-mask" id="qrModal">
-    <div class="modal">
+    <div class="modal qr-wide">
       <h3 id="qrTitle">AI 赏析额度</h3>
       <p class="hint" id="qrSub">免费用户每天 10 次，会员每天 50 次，特级会员不限次</p>
       <div class="qr-box">
-        <span class="qr-price">会员 ¥20 / 月　·　特级会员 ¥50 / 月（按月计费，30 天）</span>
         <img src="二维码.jpg" alt="运营人微信二维码">
-        <div class="qr-step">
-          ① 长按 / 截图后用<b>微信扫一扫</b>识别二维码<br>
-          ② 添加网站运营人，说明「<b>开通会员</b>」或「<b>开通特级会员</b>」<br>
-          ③ 付款并与运营人确认后，由运营人在后台为你开通对应等级<br>
-          ④ 开通后<b>刷新本页</b>，会员每日 50 次、特级会员不限次
+        <div class="qr-detail">
+          <span class="qr-price">会员 ¥20 / 月　·　特级会员 ¥50 / 月（按月计费，30 天）</span>
+          <p class="qr-note">网站建立初期，价格可商议</p>
+          <div class="qr-step">
+            ① 长按 / 截图后用<b>微信扫一扫</b>识别二维码<br>
+            ② 添加网站运营人，说明「<b>开通会员</b>」或「<b>开通特级会员</b>」<br>
+            ③ 付款并与运营人确认后，由运营人在后台为你开通对应等级<br>
+            ④ 开通后<b>刷新本页</b>，会员每日 50 次、特级会员不限次
+          </div>
         </div>
       </div>
       <p class="hint" id="qrTip"></p>

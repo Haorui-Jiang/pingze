@@ -192,7 +192,7 @@ pingze/
 │   ├── vendor/                # Self-hosted third-party libraries (supabase-js UMD, 2.118.0)
 │   ├── supabase-config.example.js  # Frontend config template (copy to supabase-config.js and fill in)
 │   ├── baidu_verify_codeva-W1T8O1gd3p.html  # Baidu site-ownership verification file — name and content must not change
-│   └── 二维码.jpg             # Membership payment QR code
+│   └── QSWX.jpg               # Membership payment QR code (WeCom)
 ├── lib/                       # Server-side logic shared by the local backend and the Netlify functions
 │   ├── supabase-store.js      # Supabase REST access layer, JWT → user
 │   ├── admin.js               # Admin auth + user listing + membership tier changes

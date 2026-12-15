@@ -118,7 +118,7 @@ pingze/
 │   ├── vendor/                # 自托管第三方库（supabase-js UMD，2.118.0）
 │   ├── supabase-config.example.js  # 前端配置模板（复制为 supabase-config.js 后填真实值）
 │   ├── baidu_verify_codeva-W1T8O1gd3p.html  # 百度站长平台站点归属验证文件，**文件名与内容不可改动**
-│   └── 二维码.jpg             # 会员 / 特级会员付费引导二维码
+│   └── QSWX.jpg               # 会员 / 特级会员付费引导二维码（企业微信）
 ├── lib/                       # 本地后端与 Serverless 函数共用的服务端逻辑
 │   ├── supabase-store.js      # Supabase REST 访问层、JWT 换用户
 │   ├── admin.js               # 管理员鉴权 + 用户列表 + 改会员等级

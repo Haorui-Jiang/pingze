@@ -95,8 +95,8 @@
 | Tier | `tier` value | AI insight quota | Price |
 |---|---|---|---|
 | Free | `free` | 10/day | free |
-| Member | `member` | 50/day | ¥20 / month (30 days) |
-| Premium | `premium` | **unlimited** | ¥50 / month (30 days) |
+| Member | `member` | 50/day | ¥10 / month (30 days per month) |
+| Premium | `premium` | **unlimited** | ¥30 / month (30 days per month) |
 
 - **Daily quota**: applies to AI insight only — the tone/rhyme lookup never counts. Resets on the
   Beijing-time calendar day.

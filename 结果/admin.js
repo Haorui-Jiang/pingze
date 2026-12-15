@@ -135,8 +135,8 @@
    *  tools/verify-quota.js 会断言三处档位清单相同，加档必须三处一起改。 */
   var TIER_OPTIONS = [
     ['free', '免费用户（10 次/天）'],
-    ['member', '会员 ¥20/月（50 次/天）'],
-    ['premium', '特级会员 ¥50/月（不限次）'],
+    ['member', '会员 ¥10/月（50 次/天）'],
+    ['premium', '特级会员 ¥30/月（不限次）'],
   ];
   var TIER_LABEL = { free: '免费用户', member: '会员', premium: '特级会员' };
 

@@ -232,8 +232,14 @@
 
   .copy-bar { display: flex; gap: 10px; align-items: center; margin-top: 16px; flex-wrap: wrap; }
   .copy-bar textarea {
-    flex: 1; min-height: 38px; font-size: 13px; font-family: monospace;
+    flex: 1; min-width: 0; min-height: 38px; font-size: 13px; font-family: monospace;
     color: var(--ink-soft); padding: 8px 10px;
+  }
+  /* 复制全部 / 保存结果：桌面横排；手机端竖排到文本域右侧同一列 */
+  .copy-actions { display: flex; gap: 8px; align-items: center; flex: 0 0 auto; }
+  .copy-actions .mini-btn { white-space: nowrap; }
+  @media (max-width: 600px) {
+    .copy-actions { flex-direction: column; align-items: stretch; }
   }
   .mini-btn {
     font-family: inherit; font-size: 14px; letter-spacing: 2px; color: var(--seal);
@@ -458,8 +464,10 @@ var _hmt = _hmt || [];
 
     <div class="copy-bar">
       <textarea id="copyText" readonly></textarea>
-      <button class="mini-btn" id="btnCopy" onclick="copyResult()">复制全部</button>
-      <button class="mini-btn save-btn" id="btnSaveQuery" style="display:none">☆ 保存本次查询</button>
+      <div class="copy-actions">
+        <button class="mini-btn" id="btnCopy" onclick="copyResult()">复制全部</button>
+        <button class="mini-btn save-btn" id="btnSaveQuery" style="display:none">☆ 保存结果</button>
+      </div>
     </div>
     <span class="hint" id="saveTip"></span>
   </div>

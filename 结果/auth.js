@@ -862,7 +862,7 @@
       // 保存成功后自动打开「查询记录」面板并刷新内容
       await openAndRefreshRecords();
     } finally {
-      if (btn) { btn.disabled = false; btn.textContent = '☆ 保存本次查询'; }
+      if (btn) { btn.disabled = false; btn.textContent = '☆ 保存结果'; }
     }
   }
 
@@ -994,7 +994,7 @@
     }
     var rows = res.data || [];
     if (!rows.length) {
-      list.innerHTML = '<span class="hint">还没有查询记录。查询后点「☆ 保存本次查询」即可收藏到这里；生成 AI 赏析也会自动保存。</span>';
+      list.innerHTML = '<span class="hint">还没有查询记录。查询后点「☆ 保存结果」即可收藏到这里；生成 AI 赏析也会自动保存。</span>';
       return;
     }
 

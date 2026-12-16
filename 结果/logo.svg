@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="pz-logo-title pz-logo-desc">
+  <title id="pz-logo-title">平仄 · 平仄韵目查询站徽标</title>
+  <desc id="pz-logo-desc">宣纸底上并置两枚印章：左为绿底白字「平」，右为朱红底白字「仄」，寓意平仄对立统一。</desc>
+  <defs>
+    <style>
+      .logo-paper { fill: #f5efe3; }
+      .logo-frame { fill: none; stroke: #b08d3e; stroke-width: 3; }
+      .logo-ping { fill: #2f7d56; }
+      .logo-ze { fill: #a4322c; }
+      .logo-glyph { fill: #fffdf8; font-family: KaiTi, STKaiti, "Songti SC", serif; font-size: 64px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect x="6" y="6" width="188" height="188" rx="24" class="logo-paper"/>
+  <rect x="6" y="6" width="188" height="188" rx="24" class="logo-frame"/>
+  <rect x="22" y="42" width="74" height="116" rx="12" class="logo-ping"/>
+  <rect x="104" y="42" width="74" height="116" rx="12" class="logo-ze"/>
+  <text x="59" y="124" text-anchor="middle" class="logo-glyph">平</text>
+  <text x="141" y="124" text-anchor="middle" class="logo-glyph">仄</text>
+</svg>
